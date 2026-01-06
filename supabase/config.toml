@@ -1,0 +1,25 @@
+project_id = "qglxnjocejejomgfeqze"
+
+[functions.research-market]
+verify_jwt = true
+
+[functions.generate-email]
+verify_jwt = true
+
+[functions.research-account]
+verify_jwt = true
+
+[functions.chat-researcher]
+verify_jwt = true
+
+[functions.share-report-email]
+verify_jwt = true
+
+[functions.compare-research]
+verify_jwt = true
+
+[functions.optimize-prompt]
+verify_jwt = true
+
+[functions.parse-document]
+verify_jwt = true
